@@ -1,0 +1,11 @@
+place,country,iso2,total_area_ha,fire_count,mean_area_ha,max_fire_ha,lat_y,lon_x
+Beiras e Serra da Estrela,Portugal,PT,383278.0,494,775.87,62104.0,40.2,-8.2
+Ourense,España,ES,288217.0,683,421.99,37179.0,42.8,-8.0
+Viseu Dão Lafões,Portugal,PT,264823.0,509,520.28,67521.0,40.2,-8.2
+Região de Coimbra,Portugal,PT,209300.0,156,1341.67,64321.0,40.2,-8.2
+Zamora,España,ES,168736.0,247,683.14,40081.0,41.7,-4.7
+León,España,ES,167781.0,605,277.32,26241.0,41.7,-4.7
+Alto Tâmega,Portugal,PT,167558.0,1595,105.05,9527.0,41.5,-7.8
+Douro,Portugal,PT,162442.0,478,339.84,11932.0,41.5,-7.8
+Pyrénées-Atlantiques,France,FR,157568.0,3193,49.35,2417.0,44.8,-0.6
+Agrigento,Italia,IT,147171.0,1341,109.75,6516.0,37.5,14.2

@@ -1,0 +1,10 @@
+{
+  "rows": 43861,
+  "clean_rows": 43521,
+  "removed": {
+    "admlvl3 is missing": 273,
+    "admlvl5 is missing": 58,
+    "X is missing": 4,
+    "natura2k_percent is above 100": 5
+  }
+}
